@@ -3,6 +3,14 @@
   "schemaVersion": 2,
   "releases": [
     {
+      "version": "0.4.28-alpha.59+189",
+      "date": "2026-11-22",
+      "notes": [
+        "Kansas permits whose directions start with \"Head toward\" or include ramps now load and build their route.",
+        "Kansas routes now follow the direction of traffic on ramps and divided highways, so a route is never drawn going the wrong way."
+      ]
+    },
+    {
       "version": "0.4.28-alpha.58+188",
       "date": "2026-11-17",
       "notes": [
