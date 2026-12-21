@@ -3,6 +3,13 @@
   "schemaVersion": 2,
   "releases": [
     {
+      "version": "0.4.28-alpha.60+190",
+      "date": "2026-12-21",
+      "notes": [
+        "You can now report a problem after your free trial ends, even if you can’t complete a payment. In My account, go to Help & support and tap Report a problem."
+      ]
+    },
+    {
       "version": "0.4.28-alpha.59+189",
       "date": "2026-11-22",
       "notes": [

@@ -1,33 +1,39 @@
 {
-  "latestVersionName": "0.4.28-alpha.59",
-  "latestVersionCode": 2189,
-  "minimumVersionCode": 2189,
+  "latestVersionName": "0.4.28-alpha.60",
+  "latestVersionCode": 2190,
+  "minimumVersionCode": 2190,
   "required": true,
-  "apkUrl": "https://github.com/ussblade/PermitRoutePro-Alpha-Releases/releases/download/v0.4.28-alpha.59/permit-route-pro-v0.4.28-alpha.59.apk",
-  "apkSha256": "20209178e302d7523afc2da25397d0f7c9bf338170262a9412acd2f4e7fa70c3",
-  "apkSizeBytes": 67084273,
+  "apkUrl": "https://github.com/ussblade/PermitRoutePro-Alpha-Releases/releases/download/v0.4.28-alpha.60/permit-route-pro-v0.4.28-alpha.60.apk",
+  "apkSha256": "c93217b70a66d1ff7617f5172f1dfc1ce1d606f48efd411175cd4e43eb64304b",
+  "apkSizeBytes": 67084641,
   "apks": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/ussblade/PermitRoutePro-Alpha-Releases/releases/download/v0.4.28-alpha.59/permit-route-pro-v0.4.28-alpha.59-arm64-v8a.apk",
-      "apkSha256": "5eb6f146ad2665ff284ae9f4a1b125cb485c92cfc06e8941c80d5edd11218362",
+      "apkUrl": "https://github.com/ussblade/PermitRoutePro-Alpha-Releases/releases/download/v0.4.28-alpha.60/permit-route-pro-v0.4.28-alpha.60-arm64-v8a.apk",
+      "apkSha256": "85dde6bd808ae26315b16fe58ef08228e38037767467ccbfbad523ce32498c19",
       "apkSizeBytes": 34791451
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/ussblade/PermitRoutePro-Alpha-Releases/releases/download/v0.4.28-alpha.59/permit-route-pro-v0.4.28-alpha.59-armeabi-v7a.apk",
-      "apkSha256": "85175e9d2556704860d411e04fa9715194bebc674e0b8c9c7db4418615706214",
-      "apkSizeBytes": 33431159
+      "apkUrl": "https://github.com/ussblade/PermitRoutePro-Alpha-Releases/releases/download/v0.4.28-alpha.60/permit-route-pro-v0.4.28-alpha.60-armeabi-v7a.apk",
+      "apkSha256": "911015322ddf8391642306e716dcb699c1214416e70612a22b896ad42777195a",
+      "apkSizeBytes": 33431307
     },
     "x86_64": {
-      "apkUrl": "https://github.com/ussblade/PermitRoutePro-Alpha-Releases/releases/download/v0.4.28-alpha.59/permit-route-pro-v0.4.28-alpha.59-x86_64.apk",
-      "apkSha256": "6a355d6c6b469bb41222069d85d7e392914b86c12b2f4de0acba79fda299b114",
-      "apkSizeBytes": 35374219
+      "apkUrl": "https://github.com/ussblade/PermitRoutePro-Alpha-Releases/releases/download/v0.4.28-alpha.60/permit-route-pro-v0.4.28-alpha.60-x86_64.apk",
+      "apkSha256": "95bdf2d8875fce9ef1ff8bbf794b47b685706434cdbad6b3601cd8ca9a0cefb6",
+      "apkSizeBytes": 35374435
     }
   },
   "releaseNotes": [
-    "Kansas permits whose directions start with \"Head toward\" or include ramps now load and build their route.",
-    "Kansas routes now follow the direction of traffic on ramps and divided highways, so a route is never drawn going the wrong way."
+    "You can now report a problem after your free trial ends, even if you can\u2019t complete a payment. In My account, go to Help & support and tap Report a problem."
   ],
   "releaseHistory": [
+    {
+      "versionName": "0.4.28-alpha.60",
+      "versionCode": 2190,
+      "notes": [
+        "You can now report a problem after your free trial ends, even if you can\u2019t complete a payment. In My account, go to Help & support and tap Report a problem."
+      ]
+    },
     {
       "versionName": "0.4.28-alpha.59",
       "versionCode": 2189,
@@ -742,5 +748,5 @@
       ]
     }
   ],
-  "publishedAt": "2026-11-22T19:39:08Z"
+  "publishedAt": "2026-12-21T15:13:25Z"
 }
