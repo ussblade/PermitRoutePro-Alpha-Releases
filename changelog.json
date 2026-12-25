@@ -3,6 +3,16 @@
   "schemaVersion": 2,
   "releases": [
     {
+      "version": "0.4.28-alpha.65+195",
+      "date": "2026-12-25",
+      "notes": [
+        "If your account is used on another phone, the old phone now takes you to the sign-in page and says why. Before, it told you to check your connection.",
+        "After a slow U-turn, navigation no longer slips back onto the road you just left.",
+        "The home screen now opens the permit you accepted last, even if you imported another one after it.",
+        "The notice new users see first no longer shows an old list of supported states. It now points to the current list on the website."
+      ]
+    },
+    {
       "version": "0.4.28-alpha.63+193",
       "date": "2026-12-24",
       "notes": [
