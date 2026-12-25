@@ -1,32 +1,53 @@
 {
-  "latestVersionName": "0.4.28-alpha.60",
-  "latestVersionCode": 2190,
-  "minimumVersionCode": 2190,
+  "latestVersionName": "0.4.28-alpha.63",
+  "latestVersionCode": 2193,
+  "minimumVersionCode": 2193,
   "required": true,
-  "apkUrl": "https://github.com/ussblade/PermitRoutePro-Alpha-Releases/releases/download/v0.4.28-alpha.60/permit-route-pro-v0.4.28-alpha.60.apk",
-  "apkSha256": "c93217b70a66d1ff7617f5172f1dfc1ce1d606f48efd411175cd4e43eb64304b",
-  "apkSizeBytes": 67084641,
+  "apkUrl": "https://github.com/ussblade/PermitRoutePro-Alpha-Releases/releases/download/v0.4.28-alpha.63/permit-route-pro-v0.4.28-alpha.63.apk",
+  "apkSha256": "cbcd90881f22f0cd75842c11a1e8885cce5a1f9a6bdb1370bb1e2b96823258f4",
+  "apkSizeBytes": 67459853,
   "apks": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/ussblade/PermitRoutePro-Alpha-Releases/releases/download/v0.4.28-alpha.60/permit-route-pro-v0.4.28-alpha.60-arm64-v8a.apk",
-      "apkSha256": "85dde6bd808ae26315b16fe58ef08228e38037767467ccbfbad523ce32498c19",
-      "apkSizeBytes": 34791451
+      "apkUrl": "https://github.com/ussblade/PermitRoutePro-Alpha-Releases/releases/download/v0.4.28-alpha.63/permit-route-pro-v0.4.28-alpha.63-arm64-v8a.apk",
+      "apkSha256": "fd4e957484c2c62d64a8acc6b08c63b8602aa5c0a2fc1d57048d9602dd3672c0",
+      "apkSizeBytes": 34906851
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/ussblade/PermitRoutePro-Alpha-Releases/releases/download/v0.4.28-alpha.60/permit-route-pro-v0.4.28-alpha.60-armeabi-v7a.apk",
-      "apkSha256": "911015322ddf8391642306e716dcb699c1214416e70612a22b896ad42777195a",
-      "apkSizeBytes": 33431307
+      "apkUrl": "https://github.com/ussblade/PermitRoutePro-Alpha-Releases/releases/download/v0.4.28-alpha.63/permit-route-pro-v0.4.28-alpha.63-armeabi-v7a.apk",
+      "apkSha256": "075510458c5a890a653c8b931367f2451af55c8a51d1d7aa29a5dfff16227750",
+      "apkSizeBytes": 33567095
     },
     "x86_64": {
-      "apkUrl": "https://github.com/ussblade/PermitRoutePro-Alpha-Releases/releases/download/v0.4.28-alpha.60/permit-route-pro-v0.4.28-alpha.60-x86_64.apk",
-      "apkSha256": "95bdf2d8875fce9ef1ff8bbf794b47b685706434cdbad6b3601cd8ca9a0cefb6",
-      "apkSizeBytes": 35374435
+      "apkUrl": "https://github.com/ussblade/PermitRoutePro-Alpha-Releases/releases/download/v0.4.28-alpha.63/permit-route-pro-v0.4.28-alpha.63-x86_64.apk",
+      "apkSha256": "3bcca130f08f895402308613d3c00edf182d6b1a9d9c40e1cc6ff1140b408c42",
+      "apkSizeBytes": 35498455
     }
   },
   "releaseNotes": [
-    "You can now report a problem after your free trial ends, even if you can\u2019t complete a payment. In My account, go to Help & support and tap Report a problem."
+    "Permits from Alabama, Arizona, Arkansas, California, Iowa, Louisiana, Minnesota, Missouri, Nebraska, North Carolina, South Carolina, and Wisconsin now load and draw the route from the roads printed on the permit. This is early support, so check every route against your permit before you drive.",
+    "The first permit from one of these states downloads that state\u2019s road map, about 1 MB. After that it stays on your phone.",
+    "Tennessee permits that include the Travel Route pages now load and draw their full route.",
+    "If a printed route can\u2019t be followed for certain, the app now tells you why instead of guessing.",
+    "More Oklahoma permits now draw their route.",
+    "Kansas navigation now shows and speaks the turns printed on the permit. Import your Kansas permit again to get them.",
+    "After a U-turn, navigation now carries on along the route instead of repeating the turn.",
+    "After you accept a permit and end navigation, the home screen now opens that permit\u2019s route instead of the one before it."
   ],
   "releaseHistory": [
+    {
+      "versionName": "0.4.28-alpha.63",
+      "versionCode": 2193,
+      "notes": [
+        "Permits from Alabama, Arizona, Arkansas, California, Iowa, Louisiana, Minnesota, Missouri, Nebraska, North Carolina, South Carolina, and Wisconsin now load and draw the route from the roads printed on the permit. This is early support, so check every route against your permit before you drive.",
+        "The first permit from one of these states downloads that state\u2019s road map, about 1 MB. After that it stays on your phone.",
+        "Tennessee permits that include the Travel Route pages now load and draw their full route.",
+        "If a printed route can\u2019t be followed for certain, the app now tells you why instead of guessing.",
+        "More Oklahoma permits now draw their route.",
+        "Kansas navigation now shows and speaks the turns printed on the permit. Import your Kansas permit again to get them.",
+        "After a U-turn, navigation now carries on along the route instead of repeating the turn.",
+        "After you accept a permit and end navigation, the home screen now opens that permit\u2019s route instead of the one before it."
+      ]
+    },
     {
       "versionName": "0.4.28-alpha.60",
       "versionCode": 2190,
@@ -748,5 +769,5 @@
       ]
     }
   ],
-  "publishedAt": "2026-12-21T15:13:25Z"
+  "publishedAt": "2026-12-25T06:13:35Z"
 }
